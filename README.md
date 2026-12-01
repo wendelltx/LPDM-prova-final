@@ -20,7 +20,7 @@ Este aplicativo é uma **Lista de Compras** interativa desenvolvida em Android n
 
 1. **Clonar o Repositório:**
    ```bash
-   git clone https://github.com/<SEU_USUARIO>/LPDM-prova-final.git
+   git clone https://github.com/wendelltx/LPDM-prova-final.git
    ```
 2. **Abrir no Android Studio:**
    - Abra o Android Studio, clique em `File > Open...` e selecione a pasta do projeto (`LPDM-prova-final`).
